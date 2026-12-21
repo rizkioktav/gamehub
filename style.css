@@ -26,16 +26,12 @@ body {
   font-family: system-ui, "Segoe UI", Arial, sans-serif;
 
   background:
-    radial-gradient(
-      ellipse at 12% 8%,
+    radial-gradient(ellipse at 12% 8%,
       color-mix(in srgb, var(--b) 24%, transparent),
-      transparent 50%
-    ),
-    radial-gradient(
-      ellipse at 90% 85%,
+      transparent 50%),
+    radial-gradient(ellipse at 90% 85%,
       color-mix(in srgb, var(--a) 18%, transparent),
-      transparent 55%
-    ),
+      transparent 55%),
     var(--c);
 }
 
@@ -157,7 +153,7 @@ h1 span {
 }
 
 header .eyebrow,
-header > div > p {
+header>div>p {
   display: none;
 }
 
@@ -216,7 +212,7 @@ main {
   min-height: 0;
 }
 
-main > section:not([hidden]) {
+main>section:not([hidden]) {
   display: flex;
   flex-direction: column;
   flex: 1;
@@ -242,11 +238,9 @@ main > section:not([hidden]) {
 
   padding: clamp(14px, 2vh, 25px) clamp(18px, 3vw, 34px);
 
-  background: linear-gradient(
-    120deg,
-    var(--surface),
-    color-mix(in srgb, var(--b) 22%, var(--c))
-  );
+  background: linear-gradient(120deg,
+      var(--surface),
+      color-mix(in srgb, var(--b) 22%, var(--c)));
 
   border: 1px solid var(--line);
   border-radius: 20px;
@@ -325,13 +319,13 @@ main > section:not([hidden]) {
 
 /* =========================================
    GAME CARDS
-   3 COLUMNS x 2 ROWS
+   4 COLUMNS x 2 ROWS
    ========================================= */
 
 .cards {
   display: grid;
 
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   grid-template-rows: repeat(2, minmax(0, 1fr));
 
   gap: clamp(8px, 1.3vh, 15px);
@@ -553,10 +547,8 @@ main > section:not([hidden]) {
   width: calc((100% - 24px) / 4);
   height: calc((100% - 24px) / 4);
 
-  transform: translate(
-    calc(var(--c, 0) * (100% + 8px)),
-    calc(var(--r, 0) * (100% + 8px))
-  );
+  transform: translate(calc(var(--c, 0) * (100% + 8px)),
+      calc(var(--r, 0) * (100% + 8px)));
   transition: transform 130ms cubic-bezier(0.25, 0.8, 0.3, 1);
   will-change: transform;
 }
@@ -582,11 +574,9 @@ main > section:not([hidden]) {
 }
 
 .tv.filled {
-  background: linear-gradient(
-    140deg,
-    hsl(var(--h), 85%, 70%),
-    hsl(var(--h), 80%, 40%)
-  );
+  background: linear-gradient(140deg,
+      hsl(var(--h), 85%, 70%),
+      hsl(var(--h), 80%, 40%));
 
   box-shadow:
     0 5px 0 #0005,
@@ -615,6 +605,59 @@ main > section:not([hidden]) {
 
 .flappyCanvas {
   height: 450px;
+}
+
+/* =========================================
+   TETRIS
+   ========================================= */
+
+.tetrisWrap {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 10px auto;
+}
+
+.tetrisWrap>.amt-canvas-wrap {
+  margin: 10px 0;
+}
+
+.tetrisCanvas {
+  width: min(360px, 100%);
+  height: auto;
+  aspect-ratio: 1 / 2;
+}
+
+.tetrisSide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.tetrisSide .hint {
+  margin: 0;
+}
+
+.tetrisMini {
+  width: 92px;
+  height: 92px;
+  background: #080d23;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.tetrisMini.tetrisNext {
+  width: 70px;
+  height: 70px;
+}
+
+.tetrisStats {
+  font-size: 12px;
+  color: #c9cde0;
+  min-height: 18px;
 }
 
 /* =========================================
