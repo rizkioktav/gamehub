@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Arcade LAN | 6 Games</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="effects.css" />
+    <script src="app.js" defer></script>
+    <script src="effects.js" defer></script>
+  </head>
+  <body data-theme="cyberpunk">
+    <div class="shell">
+      <header>
+        <div>
+          <h1>✦ AMT <span>PLAYGROUND</span></h1>
+        </div>
+        <div class="user">
+          <span id="userLabel">Guest belum masuk</span
+          ><button id="switchUser">Ganti akun</button>
+        </div>
+      </header>
+      <nav>
+        <button id="homeBtn">⌂ Beranda</button
+        ><button id="rankBtn">🏆 Leaderboard</button
+        ><label
+          >Tema
+          <select id="theme">
+            <option value="cyberpunk">Cyberpunk</option>
+            <option value="sakura">Sakura</option>
+            <option value="galaxy">Galaxy</option>
+            <option value="autumn">Musim Gugur</option>
+            <option value="fantasy">Fantasy</option>
+          </select></label
+        >
+      </nav>
+      <main>
+        <section id="home">
+          <div class="hero">
+            <div>
+              <div class="badge">🎮 6 GAME TERSEDIA</div>
+              <h2>Play together.<br /><em>Beat the high score.</em></h2>
+            </div>
+            <div class="heroart">🎮<small>LAN ARCADE</small></div>
+          </div>
+          <div class="sectionTitle">
+            <h2>Pilih permainan</h2>
+            <span>2 multiplayer • 4 solo</span>
+          </div>
+          <div id="cards" class="cards"></div>
+        </section>
+        <section id="play" hidden>
+          <div class="playHead">
+            <button id="backBtn">← Kembali</button>
+            <div>
+              <h2 id="gameTitle"></h2>
+              <p id="gameInfo"></p>
+            </div>
+            <button id="gameRank">🏆 Ranking</button>
+          </div>
+          <div class="arena">
+            <div class="status" id="status" aria-live="polite"></div>
+            <div id="gameArea"></div>
+            <div class="actions" id="gameActions"></div>
+          </div>
+        </section>
+        <section id="ranking" hidden>
+          <div class="sectionTitle">
+            <h2>🏆 Leaderboard</h2>
+            <label
+              >Game
+              <select id="rankGame"></select
+            ></label>
+          </div>
+          <p class="hint" id="rankHint"></p>
+          <div id="rankRows" class="rankRows"></div>
+          <button id="refreshRank">↻ Refresh ranking</button>
+        </section>
+      </main>
+      <footer>@AMT APP</footer>
+    </div>
+    <div class="modal" id="auth">
+      <div class="dialog">
+        <div class="badge">👾 GUEST MODE</div>
+        <h2>Masuk ke Arcade</h2>
+        <label
+          >Username<input
+            id="username"
+            maxlength="20"
+            placeholder="Contoh: OrangKeren"
+            autocomplete="off"
+        /></label>
+        <p id="authError" class="error"></p>
+        <div class="actions">
+          <button id="register">Buat akun</button
+          ><button id="login">Masuk</button>
+        </div>
+        <p class="hint">Gausah pake password, inget inget username kamu aja.</p>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,190 @@
+{
+    "users": {
+        "Okta": {
+            "hash": "0ccda37aaf8a5a17deca145783763b2eb2603f5a8840b0b583b6fabf1bca1e19",
+            "scores": {
+                "snake": {
+                    "value": 6,
+                    "moves": 0
+                },
+                "flappy": {
+                    "value": 7,
+                    "moves": 0
+                },
+                "memory": {
+                    "value": 25,
+                    "moves": 14
+                },
+                "2048": {
+                    "value": 512,
+                    "moves": 280
+                }
+            }
+        },
+        "nto": {
+            "hash": "0afffae493a1c226745c6efc6de83f66209ff89976b8e234cad79a6ffa6e5fcc",
+            "scores": {
+                "snake": {
+                    "value": 15,
+                    "moves": 0
+                },
+                "flappy": {
+                    "value": 51,
+                    "moves": 0
+                },
+                "2048": {
+                    "value": 256,
+                    "moves": 131
+                }
+            }
+        },
+        "enji": {
+            "hash": "42c571a1f3f04c2860c0b44cc994e15157337916c7d708f23a9a63b0beb09e88",
+            "scores": {
+                "2048": {
+                    "value": 256,
+                    "moves": 188
+                },
+                "snake": {
+                    "value": 10,
+                    "moves": 0
+                }
+            }
+        },
+        "anggie": {
+            "hash": "7f1465094b6043816efaddf3dd8c526ca1651f2feafb5f761a34600de4b3227c",
+            "scores": {
+                "snake": {
+                    "value": 0,
+                    "moves": 0
+                },
+                "flappy": {
+                    "value": 7,
+                    "moves": 0
+                },
+                "2048": {
+                    "value": 128,
+                    "moves": 66
+                },
+                "memory": {
+                    "value": 53,
+                    "moves": 15
+                }
+            }
+        }
+    },
+    "rooms": {
+        "B904C1": {
+            "id": "B904C1",
+            "game": "connect",
+            "players": [
+                "Okta"
+            ],
+            "board": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "turn": 0,
+            "winner": "",
+            "status": "finished",
+            "version": 2,
+            "created": 1797566252
+        },
+        "91BBB2": {
+            "id": "91BBB2",
+            "game": "connect",
+            "players": [
+                "Okta"
+            ],
+            "board": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ],
+            "turn": 0,
+            "winner": "",
+            "status": "finished",
+            "version": 2,
+            "created": 1797566261
+        }
+    }
+}
